@@ -1,0 +1,25 @@
+# Secrets / config locale
+.env
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Donnees (a adapter selon le projet)
+*.db
+data/
+
+# Outils / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

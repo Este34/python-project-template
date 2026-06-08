@@ -1,0 +1,2 @@
+# Dependances du projet (runtime). Exemple :
+# requests>=2.31.0

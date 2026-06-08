@@ -1,0 +1,13 @@
+# Configuration Ruff — linter + formateur Python (https://docs.astral.sh/ruff/)
+line-length = 100
+target-version = "py311"
+
+exclude = ["__pycache__", ".venv", "venv", "build", "dist"]
+
+[lint]
+select = ["E", "W", "F", "I", "UP", "B"]
+ignore = ["E501"]  # longueur de ligne geree par le formateur
+
+[format]
+quote-style = "double"
+indent-style = "space"
